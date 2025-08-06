@@ -1,0 +1,10 @@
+.container {
+  background-color: #f4f4f4;
+  text-align: center;
+  padding: 2rem;
+}
+
+.title {
+  color: #333;
+  font-size: 2rem;
+}
